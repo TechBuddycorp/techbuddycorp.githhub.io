@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "0.7.1",
-  "message": "Mise à jour v0.7.1 : ajout de la Belgique 🇧🇪, bouton réinitialiser, liens annuaire corrigés.",
-  "messageDe": "Update v0.7.1: Belgien 🇧🇪 hinzugefügt, App-Reset-Schaltfläche, Verzeichnis-Links korrigiert."
+  "versionCode": 39,
+  "versionName": "0.7.2",
+  "message": "Mise à jour v0.7.2 : mémo adapté par pays, PIN requis pour réinitialiser, corrections traductions.",
+  "messageDe": "Update v0.7.2: Notizen ans Land angepasst, PIN für Zurücksetzen erforderlich, Übersetzungskorrekturen."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.9.0",
-  "message": "Mise à jour v0.9.0 : bouton Menu accessible depuis tous les onglets.",
-  "messageDe": "Update v0.9.0: Menü-Schaltfläche jetzt in allen Tabs sichtbar."
+  "versionCode": 42,
+  "versionName": "0.9.1",
+  "message": "Mise à jour v0.9.1 : navigation améliorée, bouton Menu et roue dentée sans chevauchement.",
+  "messageDe": "Update v0.9.1: Verbesserte Navigation, Menü-Schaltfläche und Zahnrad ohne Überlappung."
 }

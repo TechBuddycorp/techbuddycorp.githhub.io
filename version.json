@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "0.9.1",
-  "message": "Mise à jour v0.9.1 : navigation améliorée, bouton Menu et roue dentée sans chevauchement.",
-  "messageDe": "Update v0.9.1: Verbesserte Navigation, Menü-Schaltfläche und Zahnrad ohne Überlappung."
+  "versionCode": 46,
+  "versionName": "1.0.3",
+  "message": "Nouveauté v1.0.3 : bouton pour noter l'app et bouton de contact dans les réglages.",
+  "messageDe": "Update v1.0.3: Bewertungs-Schaltfläche und Kontakt-Schaltfläche in den Einstellungen."
 }

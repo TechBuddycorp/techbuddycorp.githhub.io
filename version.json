@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.4",
-  "message": "Nouveauté v1.0.4 : nouvelle catégorie « Mon premier Android » avec 10 guides pour apprendre les bases.",
-  "messageDe": "Update v1.0.4: Neue Kategorie « Mein erstes Android » mit 10 Anleitungen für die Grundlagen."
+  "versionCode": 48,
+  "versionName": "1.1.0",
+  "message": "Nouveauté v1.1.0 : recherche vocale, bouton SOS pour demander de l'aide à un proche, nouvelle catégorie Banque & Paiements (Twint, QR-facture, e-banking) et 3 nouveaux guides anti-arnaques.",
+  "messageDe": "Update v1.1.0: Sprachsuche, SOS-Taste um Angehörige um Hilfe zu bitten, neue Kategorie Bank & Zahlungen (Twint, QR-Rechnung, E-Banking) und 3 neue Anti-Betrugs-Anleitungen."
 }
